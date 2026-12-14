@@ -1,2 +1,9 @@
 first line of the file, then save, then stage, 
 then either commit or undo (-) and (back-arrow)!
+
+The flow is:
+Add:
+Working dir -> Staging area
+
+Commit:
+Repository
